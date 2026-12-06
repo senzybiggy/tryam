@@ -28,6 +28,8 @@ cp .env.example .env.local   # add your CLOTHSY_API_KEY
 npm run dev
 ```
 
+> **Note on demo imagery:** the garment and model photographs under `public/` are AI-generated demo assets served from the production deployment above (the catalogue data itself lives in `src/lib/garments.ts`). They are not included in this repository snapshot.
+
 ## Credits & licence
 
 Try-on engine: [Clothsy AI](https://clothsyai.fabricvton.com). Garment and model imagery in this demo catalogue is AI-generated. Built by Adeyemo Seun (Dammy) with Muse.
