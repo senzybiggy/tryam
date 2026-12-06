@@ -8,7 +8,7 @@ Built for [HackTheFashion Global '26](https://hackthefashion-global-26.devpost.c
 
 ## What it does
 
-- **The rack** — 24 Nigerian/West African pieces (Ankara, Aso Oke, Adire, Kente, Isiagu, lace, sequins…) with Women / Men / Unisex filters and naira prices.
+- **The rack** — 100 Nigerian/West African pieces (Ankara, Aso Oke, Adire, Kente, Isiagu, lace, sequins…) with Women / Men / Unisex filters and naira prices.
 - **The fitting room** — upload a photo (or use the demo model), tick the 18+ consent box, and the Clothsy engine renders you wearing the garment. Results are labelled AI-generated, with a note that the result link lasts 24 hours. Failed try-ons are refunded automatically, and the UI says so.
 - **Try Anything** — a second door: upload any garment photo plus your photo and try on clothes that are not in the store at all. A vendor's Instagram screenshot becomes a fitting room.
 - **WhatsApp ordering** — every result carries an order button that opens WhatsApp with the garment name and price prefilled.
